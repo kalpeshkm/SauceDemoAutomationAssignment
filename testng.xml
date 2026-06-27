@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
+
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/kalpe/Downloads/teamcamp-playwright-automation/SauceDemoAutomationAssignment">
+        <classes>
+            <class name="tests.LoginTest"/>
+
+            <class name="tests.DashboardTest"/>
+
+            <class name="tests.CartTest"/>
+
+            <class name="tests.CheckoutTest"/>
+
+            <class name="tests.LogoutTest"/>
+        </classes>
+    </test>
+</suite>
